@@ -1,5 +1,4 @@
-## Hi there 👋
-\💻 Aspiring Data Analyst  
+💻 Aspiring Data Analyst  
 📊 Skills: Excel, SQL, Power BI, Tableau  
 📈 Interested in Data Analytics & Business Intelligence  
 📫 Reach me on LinkedIn
